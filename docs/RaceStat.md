@@ -1,0 +1,45 @@
+# NASCAR.Data.Client.Model.RaceStat
+## Properties
+
+Name | Type | Description | Notes
+------------ | ------------- | ------------- | -------------
+**RaceId** | **int?** | NASCAR One/API race identifier, not the History race identifier. | [optional] 
+**HistoryRaceId** | **int?** | Historical race identifier; not the NASCAR One/API NASCAR.Data.DataProviders.Models.Stats.RaceStatData.race_id. | [optional] 
+**SeriesId** | **int?** | Series identifier. | [optional] 
+**Season** | **int?** | Race season. | [optional] 
+**HistoryDriverId** | **int?** | Historical identifier for the driver; not the NASCAR One/API NASCAR.Data.DataProviders.Models.Stats.RaceStatData.driver_id. | [optional] 
+**TrackId** | **int?** | NASCAR One/API track identifier. | [optional] 
+**DriverId** | **int?** | API driver identifier; null when no API driver mapping exists. | [optional] 
+**RaceName** | **string** | Race name. | [optional] 
+**FirstName** | **string** | Driver&#x27;s first name. Filled in from our own driver records whenever we have              them, so this stays populated even for a race the outside data source hasn&#x27;t caught up              on yet; otherwise it falls back to whatever that source provides. | [optional] 
+**Nickname** | **string** | Driver&#x27;s nickname. We don&#x27;t keep a separate nickname of our own, so this always              comes from the outside data source and can be blank if that source hasn&#x27;t caught up yet. | [optional] 
+**LastName** | **string** | Driver&#x27;s last name. Filled in from our own driver records whenever we have them,              so this stays populated even for a race the outside data source hasn&#x27;t caught up on yet;              otherwise it falls back to whatever that source provides. | [optional] 
+**Suffix** | **string** | Driver&#x27;s name suffix. Filled in from our own driver records whenever we have              them, so this stays populated even for a race the outside data source hasn&#x27;t caught up on              yet; otherwise it falls back to whatever that source provides. | [optional] 
+**Track** | **string** | Track name. Filled in from our own track records whenever we have them, so this              stays populated even for a race the outside data source hasn&#x27;t caught up on yet; otherwise              it falls back to whatever that source provides. | [optional] 
+**VehicleNumber** | **string** | Vehicle number as text, preserving leading zeroes. Filled in from our own entry              list whenever we have it, so this stays populated even for a race the outside data source              hasn&#x27;t caught up on yet; otherwise it falls back to whatever that source provides. | [optional] 
+**ScheduledDate** | **DateTimeOffset?** | The race&#x27;s own scheduled date as a source-local clock value, with no UTC offset,              always resolved from our own records so it never depends on the outside data source              catching up. | [optional] 
+**ActualDate** | **DateTimeOffset?** | The authoritative History actual start as a source-local clock value, without              a UTC offset; null when unknown. Never inferred from the scheduled start. | [optional] 
+**TrackLength** | **double?** | Track length, in miles. Filled in from our own track records whenever we have              them, so this stays populated even for a race the outside data source hasn&#x27;t caught up on              yet; otherwise it falls back to whatever that source provides. | [optional] 
+**ScheduledLaps** | **int?** | Scheduled number of laps for this race. | [optional] 
+**ActualLaps** | **int?** | Actual number of laps for this race. | [optional] 
+**StartingPosition** | **int?** | Starting position. | [optional] 
+**MidRacePosition** | **int?** | Mid race position. | [optional] 
+**FinishingPosition** | **int?** | Finishing position. | [optional] 
+**ClosingLapsPosition** | **int?** | Closing laps position. | [optional] 
+**ClosingLapsDiff** | **int?** | Closing laps differential. | [optional] 
+**BestPosition** | **int?** | Best position. | [optional] 
+**WorstPosition** | **int?** | Worst position. | [optional] 
+**GreenFlagPasses** | **int?** | Green flag passes. | [optional] 
+**PassingDifferential** | **int?** | Passing differential. | [optional] 
+**GreenFlagTimesPassed** | **int?** | Green flag times passed. | [optional] 
+**QualityPasses** | **int?** | Quality passes. | [optional] 
+**FastestLaps** | **int?** | Fastest laps run. | [optional] 
+**LapsInTop15** | **int?** | Laps in Top15. | [optional] 
+**LapsLed** | **int?** | Laps led. | [optional] 
+**LapsCompleted** | **int?** | Laps completed. | [optional] 
+**AverageRunningPosition** | **double?** | Average running position. | [optional] 
+**DriverRating** | **double?** | Driver rating. | [optional] 
+**LastUpdate** | **DateTimeOffset?** | Time this record was last refreshed in the warehouse. | [optional] 
+
+[[Back to Model list]](../README.md#documentation-for-models) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to README]](../README.md)
+
